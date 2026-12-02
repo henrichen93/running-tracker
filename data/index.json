@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:30:14.085Z",
+  "generatedAt": "2026-12-02T12:00:20.533Z",
   "today": "2026-12-02",
   "events": [
     {
@@ -10,9 +10,9 @@
       "end": "2026-12-06",
       "status": "ongoing",
       "participants": 8,
-      "totalKm": 90.4,
+      "totalKm": 90.7,
       "completed": 3,
-      "activities": 31
+      "activities": 32
     }
   ]
 }
