@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T15:45:14.323Z",
-  "today": "2026-12-06",
+  "generatedAt": "2026-12-06T17:00:14.345Z",
+  "today": "2026-12-07",
   "events": [
     {
       "id": "2f-run4fun",
@@ -8,7 +8,7 @@
       "description": "Chạy tích luỹ km từ 23/11 đến 23:59 ngày 06/12. Nữ 15 km, Nam 25 km.",
       "start": "2026-11-23",
       "end": "2026-12-06",
-      "status": "ongoing",
+      "status": "finished",
       "participants": 9,
       "totalKm": 146.1,
       "completed": 5,
