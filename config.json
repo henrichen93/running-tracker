@@ -56,6 +56,10 @@
         "21089354802": {
           "status": "invalid",
           "reason": "Bị trùng"
+        },
+        "21250019675": {
+          "status": "valid",
+          "reason": "nice try"
         }
       },
       "manualActivities": []
